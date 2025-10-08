@@ -1,0 +1,126 @@
+html{
+    scroll-behavior: smooth;
+}
+
+
+@font-face {
+    font-family: 'myfont';
+    src: url('fonts/Valestine.ttf') format('truetype');
+    font-family: 'myfont2';
+    src: url('fonts/Signatrue.ttf') format('truetype');
+}
+
+*{
+    text-decoration: none;
+}
+body{ 
+    background-color: bisque;
+    
+
+}
+.navibarlinks  {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px 8px;
+    padding: 8px 15px;
+     margin-top:2px;
+     border-radius: 15px;
+     box-shadow: 0px 0px 10px  rgba(0,0,0,0.5);
+     background-color: #f2cfa4;
+    
+
+     
+   
+    
+    
+}
+.logo a{
+    color: black;
+    text-decoration: none;
+    font-size: 200%;
+    font-weight: 200;
+    font-family: myfont2,cursive;
+    margin-left: 20px;
+     
+}
+.oneborder{
+    font-size: 150%;
+    font-weight: 3000;
+}
+
+li{
+    list-style: none;
+    display: inline-block;
+    margin-right: 10px;
+}
+.oneborder ul>li >a{
+    color: black;
+    font-weight: 900px
+    ;
+}
+.oneborder :hover{
+    color: red;
+}
+.about{
+    border:1px solid blanchedalmond;
+    background-color: blanchedalmond ;
+
+    max-width: 500px;
+    max-height: 600px;
+    margin: 50px auto ;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    font-size: 100%;
+    font-weight: 100;
+
+}
+.projects{
+    text-align: center;
+    font-size: 100%;
+    font-weight: 200;
+}
+#prj{
+    position:sticky;
+}
+.img{
+    width: 400px;
+    height: 400px;
+}
+#p1{
+    max-width: 400px;
+    max-height: 400px;
+    position: relative;
+    left: 37%
+}
+.contact{
+   
+    border:1px solid blanchedalmond;
+    background-color: blanchedalmond ;
+
+    max-width: 500px;
+    max-height: 600px;
+    margin: 50px auto ;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    font-size: 100%;
+    font-weight: 100
+    ;
+}
+.img1{
+    width: 10%;
+    height: 10%;
+    display: inline-block;
+    margin-right: 15px;
+}
+#para{
+    font-size: 100%;
+    font-weight: 200;
+}
+.navibar{
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+}
